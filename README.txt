@@ -1,0 +1,1 @@
+V2.2 Beta：上傳 index.html 與 cards 資料夾至 life-tarot repository 根目錄。網址與 QR 指向預定網站，部署前不可用。GA4 尚未串接。
